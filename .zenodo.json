@@ -1,0 +1,26 @@
+{
+  "title": "IEEE-754 Binary32 (FP32) Zero-NOT Boolean Circuits (16 Circuits: FP32-sqrt 948A, FP32-div 2,157A, FP32-add 856A, FP32-mul 1,876A \u2014 6-for-6 Improvement vs ABY)",
+  "upload_type": "software",
+  "description": "<p>Sixteen verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for full IEEE-754 binary32 (FP32 / single-precision) floating-point arithmetic (eq, lt, add, mul, sqr, div, sqrt, f2i, i2f) with exact roundTiesToEven, full subnormal support, signed zeros, +-Inf, and canonical quiet NaN (0x7FC00000). Strictly improves on all six overlapping FP32 circuits in encryptogroup/ABY (Demmler et al., NDSS 2015 / ACM CCS 2015) across both non-linear gate count and AND-depth: fp32_sqrt at 948 AND (2.59x fewer than ABY nostatus 2,455) and AD=143 (vs 197); fp32_div at 2,157 AND (2.50x fewer than 5,395) and AD=195 (vs 296); fp32_add at 856 AND (2.17x fewer than 1,857) and AD=58 (vs 59); fp32_mul at 1,876 AND (1.61x fewer than 3,016) and AD=45 (vs 47); fp32_sqr at 991 AND (1.56x fewer than 1,550) and 1,391 AND / AD=28 / GD=58; and fp32_lt at 169 AND / AD=10 (vs 218 / AD=12). All 8 unary 32-bit circuits (fp32_sqr, fp32_sqrt, fp32_f2i, fp32_i2f) are exhaustively proven exact over all 2^32 = 4,294,967,296 inputs (34,359,738,368 evaluations, 0 errors), and fp32_add_min_and === fp32_add_min_ad is formally proven UNSAT across all 2^64 pairs via Kissat 4.0.4.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP32",
+    "binary32",
+    "floating-point",
+    "Boolean circuit",
+    "ABY",
+    "MPC",
+    "FHE",
+    "PPML",
+    "Karatsuba",
+    "Wallace tree",
+    "AND-depth"
+  ],
+  "version": "1.0.0"
+}

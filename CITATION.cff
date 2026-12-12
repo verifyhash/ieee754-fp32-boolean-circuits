@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these IEEE-754 binary32 Boolean circuits, please cite this release."
+title: "IEEE-754 Binary32 (FP32) Zero-NOT Boolean Circuits (16 Circuits: FP32-sqrt 948A, FP32-div 2,157A, FP32-add 856A, FP32-mul 1,876A — 6-for-6 Improvement vs ABY)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ieee754-fp32-boolean-circuits"
